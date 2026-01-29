@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Repo Activity</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Repository Activity</h1>
+        <p class="subtitle">
+          Latest GitHub <strong>push</strong>, <strong>pull request</strong>, and
+          <strong>merge</strong> events.
+        </p>
+      </header>
+
+      <section class="controls">
+        <div class="status">
+          <span id="status-indicator" class="status-indicator status-idle"></span>
+          <span id="status-text">Idle</span>
+        </div>
+        <button id="refresh-button" type="button">Refresh now</button>
+      </section>
+
+      <section class="events">
+        <table class="events-table">
+          <thead>
+            <tr>
+              <th>Message</th>
+              <th>Action</th>
+              <th>Author</th>
+              <th>When (UTC)</th>
+            </tr>
+          </thead>
+          <tbody id="events-body">
+            <tr class="placeholder-row">
+              <td colspan="4">No activity yet. Trigger a push or PR.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="/static/main.js"></script>
+  </body>
+</html>
+
